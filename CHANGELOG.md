@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1](https://github.com/oxidezap/baileyrs/compare/v0.4.0...v0.4.1) (2026-12-03)
+
+
+### Features
+
+* support audio stickers and merge additive whatsapp-rust WAProto schema ([#219](https://github.com/oxidezap/baileyrs/issues/219)) ([e555ddb](https://github.com/oxidezap/baileyrs/commit/e555ddb77b7e0ab4ed5466dd42f7b51a2b97c23c))
+
 ## [0.4.0](https://github.com/oxidezap/baileyrs/compare/v0.3.18...v0.4.0) (2026-11-30)
 
 
